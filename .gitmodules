@@ -1,0 +1,6 @@
+[submodule "belajar-git-submodule/belajar-git-submodule"]
+	path = belajar-git-submodule/belajar-git-submodule
+	url = git@github.com:Wannn15/belajar-git-submodule.git
+[submodule "belajar-git-submodule/scripts"]
+	path = belajar-git-submodule/scripts
+	url = git@github.com:Wannn15/belajar-git-submodule.git
